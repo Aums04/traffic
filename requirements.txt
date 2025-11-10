@@ -1,0 +1,6 @@
+tensorflow
+gradio
+matplotlib
+scikit-learn
+Pillow
+pandas
